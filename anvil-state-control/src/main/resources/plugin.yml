@@ -1,0 +1,6 @@
+name: AnvilStateControl
+version: 1.0.0
+main: ru.example.anvilstatecontrol.AnvilStateControlPlugin
+api-version: '1.20'
+author: Codex
+description: Позволяет ремонтировать и повреждать наковальню через ПКМ предметами.
